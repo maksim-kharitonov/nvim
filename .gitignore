@@ -1,0 +1,30 @@
+# Lazy.nvim (менеджер плагинов)
+lazy-lock.json
+.lazy/
+
+# Mason (установленные LSP серверы)
+mason/
+mason*.log
+
+# Папки с плагинами (обычно они в lazy/)
+lazy/
+
+# Временные файлы Neovim
+*.swp
+*.swo
+*~
+Session.vim
+
+# Логи
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Резервные копии
+*.bak
+*.backup
+
+# Telemetry
+telemetry/
