@@ -71,5 +71,7 @@ mason_lspconfig.setup({
         "gopls",
         "rust_analyzer",
         "lua_ls",
+        "pyright",
+        "ruff", -- python linter
     },
 })
