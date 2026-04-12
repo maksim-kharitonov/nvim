@@ -46,3 +46,7 @@ vim.keymap.set("n", "]d", function() vim.diagnostic.jump({ count = -1}) end)
 -- neo-tree
 vim.keymap.set("n", "<leader>e", ":Neotree toggle<CR>", { desc = "Toggle neo-tre" })
 vim.keymap.set("n", "<leader>E", ":Neotree focus filesystem left<CR>", { desc = "Focus neo-tree" })
+-- neo-test
+vim.keymap.set("n", "<leader>tt", function() require("neotest").run.run() end)
+vim.keymap.set("n", "<leader>tf", function() require("neotest").run.run(vim.fn.expand("%")) end)
+vim.keymap.set("n", "<leader>to", function() require("neotest").output.open() end)

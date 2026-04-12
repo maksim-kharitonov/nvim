@@ -49,6 +49,16 @@ require("lazy").setup({
    {
        "robitx/gp.nvim",
    },
+   -- neotest
+   {
+       "nvim-neotest/neotest",
+       dependencies = {
+           "nvim-neotest/nvim-nio",
+           "nvim-neotest/neotest-go",
+           "nvim-lua/plenary.nvim",
+           "nvim-treesitter/nvim-treesitter",
+       }
+   },
 })
 
 -- Mason ensure plugin list is installed
